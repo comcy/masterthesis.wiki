@@ -7,3 +7,7 @@ Dieses Repository ist in zwei Hauptverzeichnisse gegliedert:
 1. Entwicklung
 2. Dokumentation
 
+## Entwicklung
+
+
+## Dokumentation
